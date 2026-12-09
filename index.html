@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Political Dynasty</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Courier New, script;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f5edff;
+            color: #32104f;
+        }
+
+        /* NAVIGATION BAR */
+        header {
+            background-color: #500071;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: white;
+            font-size: 23px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #d8aaff;
+        }
+
+        /* HOME SECTION */
+        .home {
+            min-height: 90vh;
+            background: linear-gradient(
+                rgba(38, 0, 68, 0.85),
+                rgba(104, 35, 153, 0.85)
+            ),
+            url('https://img.freepik.com/premium-photo/treasury-department-building-washington_850000-17506.jpg');
+
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 30px;
+        }
+
+        .home h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+            letter-spacing: 4px;
+        }
+
+        .home h2 {
+            color: #e5c5ff;
+            margin-bottom: 20px;
+        }
+
+        .home p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            background: #a855f7;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            color: #5b168a;
+        }
+
+        /* GENERAL SECTIONS */
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 35px;
+            color: #641c91;
+            margin-bottom: 30px;
+        }
+
+        .description {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+            font-size: 17px;
+            line-height: 1.9;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            background: #ffffff;
+        }
+
+        /* HISTORY SECTION */
+        .history {
+            background: #ead8ff;
+        }
+
+        /* CARDS */
+        .card-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(50, 0, 80, 0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: #7825a8;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        /* ADVANTAGES */
+        .advantages {
+            background: #ffffff;
+        }
+
+        /* DISADVANTAGES */
+        .disadvantages {
+            background: #ead8ff;
+        }
+
+        /* QUOTE SECTION */
+        .quote {
+            background: #38005c;
+            color: white;
+            text-align: center;
+            padding: 70px 10%;
+        }
+
+        .quote h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .quote p {
+            font-size: 19px;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: white;
+            text-align: center;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #260044;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            .home h1 {
+                font-size: 38px;
+            }
+
+            .home h2 {
+                font-size: 20px;
+            }
+
+            .card-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="logo">POLITICAL DYNASTY</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#history">History</a>
+            <a href="#pros">Pros</a>
+            <a href="#cons">Cons</a>
+	    <a href="#purpose">Purpose</a>
+	</nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div>
+            <h1 style="font-family:Courier New;">POLITICAL DYNASTY</h1>
+
+            <h2 style="font-family:Brush Script MT;font-size:35px;">Power, Family, and Leadership</h2>
+
+            <p>
+                Understanding the influence of political families
+                in government, leadership, and democracy.
+                Discover how political dynasties shape our society
+                and affect the future of our nation.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <h2 class="section-title">What is Political Dynasty?</h2>
+
+        <p class="description">
+            A political dynasty is a family in which two or more members hold elected government positions across multiple elections, either simultaneously or successively.
+        </p>
+
+    </section>
+
+    <!-- HISTORY -->
+    <section class="history" id="history">
+
+        <h2 class="section-title">History of Political Dynasty</h2>
+
+        <p class="description">
+            Political dynasties trace their origins to pre‑colonial leadership structures such as the datus, were formalized under Spanish rule through the principalía class, and became deeply entrenched during the American colonial period, continuing into modern politics where they dominate elected positions.        </p>
+
+    </section>
+
+    <!-- PROS -->
+    <section class="pros" id="pros">
+
+        <h2 class="section-title">Pros of Political Dynasty</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Leadership</h3>
+                <p>
+                   They provide consistent leadership and support long-term development for the community.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Generational Knowledge Transfer</h3>
+                <p>The presence of political dynasties allows for mentorship and preparation of future leaders within the family.</p>
+            </div>
+
+            <div class="card">
+                <h3>Experienced Governance</h3>
+                <p>Generational involvement in politics equips family members with deep institutional knowledge and a nuanced understanding of governance. </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONS -->
+    <section class="cons" id="cons">
+
+        <h2 class="section-title">Cons of Political Dynasty</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Abuse of Power</h3>
+                <p>Political families frequently exploit public funds for their personal gain, leading to widespread corruption and misuse of resources, especially in projects and social services.
+</p>
+            </div>
+
+            <div class="card">
+                <h3>Unfair Competition</h3>
+                <p>
+                    Runnning candidates may struggle to
+                    compete with them, since of established political families.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Patronage Politics and Vote-Buying</h3>
+                <p>Political families may give out government jobs, contracts, or material benefits to people, in exchange for support and political loyalty. They may also pay tons of people just to vote for them.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- QUOTE -->
+    <div class="quote">
+        <h2>Think About Democracy</h2>
+
+        <p>
+            "Leadership should be based on competence,
+            integrity, and service to the people,
+            not simply on a family name."
+        </p>
+    </div>
+
+    <!-- PURPOSE -->
+    <section class="purpose" id="purpose">
+
+        <h2 class="section-title">Purpose of this Website</h2>
+
+        <p class="description">
+            This website aims to educate people about political
+            dynasties, encourage critical thinking, and promote
+            awareness of democracy, equality, and responsible
+            leadership.
+        </p>
+
+        <a href="#home" class="btn">Back to Top</a>
+
+    </section>
+
+
+
+</body></html>
